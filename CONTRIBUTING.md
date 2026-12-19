@@ -476,7 +476,7 @@ line of the block inside an `if`.
 
 Locals are used to keep track of definitions and references in local or global
 scopes, see [upstream
-documentation](https://tree-sitter.github.io/tree-sitter/syntax-highlighting#local-variables).
+documentation](https://tree-sitter.github.io/tree-sitter/3-syntax-highlighting.html#local-variables).
 Note that nvim-treesitter uses more specific subcaptures for definitions and
 **does not use locals** (for highlighting or any other purpose). These queries
 are only provided for limited backwards compatibility.
